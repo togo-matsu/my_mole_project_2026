@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1",
+    "name": "Raw Edge Wool Coat",
+    "price": 89000,
+    "description": "切りっぱなしのディテールが特徴的な、最高級ウールを使用したオーバーサイズコート。冬の静寂に溶け込むシルエット。",
+    "category": "OUTER"
+  },
+  {
+    "id": "2",
+    "name": "Silk Blend Knit",
+    "price": 24000,
+    "description": "肌に吸い付くようなシルク混のニット。繊細な編み目と絶妙な透け感が、日常に緊張感と美しさをもたらします。",
+    "category": "TOPS"
+  },
+  {
+    "id": "3",
+    "name": "Structured Trousers",
+    "price": 32000,
+    "description": "建築的なシルエットを持つワイドパンツ。歩くたびに流れるような動きを見せ、立ち姿を美しく整えます。",
+    "category": "BOTTOMS"
+  },
+  {
+    "id": "4",
+    "name": "Minimalist Leather Tote",
+    "price": 45000,
+    "description": "継ぎ目を最小限に抑えた、一枚革のような質感を愉しむトートバッグ。使うほどに深まる風合い。",
+    "category": "ACCESSORIES"
+  },
+  {
+    "id": "5",
+    "name": "Sheer Cotton Shirt",
+    "price": 19800,
+    "description": "空気のように軽いシアーコットンを使用したシャツ。重ね着をすることで、光と影のレイヤードを愉しめます。",
+    "category": "TOPS"
+  },
+  {
+    "id": "6",
+    "name": "Geometric Silver Ring",
+    "price": 15000,
+    "description": "数学的な美しさを持つシルバーリング。指先に静かな主張を添える、職人によるハンドメイドピース。",
+    "category": "JEWELRY"
+  }
+]
